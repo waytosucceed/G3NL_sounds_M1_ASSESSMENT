@@ -1,0 +1,717 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Short and long vowels (a and e) sounds ",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word has a short 'a' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "cake",
+        "sound": "./assests/sounds/qasounds/cake.mp3"
+      },
+      {
+        "text": "cap",
+        "sound": "./assests/sounds/qasounds/cap.mp3"
+      },
+      {
+        "text": "game",
+        "sound": "./assests/sounds/qasounds/game.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word has a long 'e' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "bed",
+        "sound": "./assests/sounds/qasounds/bed.mp3"
+      },
+      {
+        "text": "red",
+        "sound": "./assests/sounds/qasounds/red.mp3"
+      },
+      {
+        "text": "see",
+        "sound": "./assests/sounds/qasounds/see.mp3"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the word with a long 'a' sound.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "mat",
+        "sound": "./assests/sounds/qasounds/mat.mp3"
+      },
+      {
+        "text": "made",
+        "sound": "./assests/sounds/qasounds/made.mp3"
+      },
+      {
+        "text": "dad",
+        "sound": "./assests/sounds/qasounds/dad.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which word has a short 'e' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "meet",
+        "sound": "./assests/sounds/qasounds/meet.mp3"
+      },
+      {
+        "text": "men",
+        "sound": "./assests/sounds/qasounds/men.mp3"
+      },
+      {
+        "text": "me",
+        "sound": "./assests/sounds/qasounds/me.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word has a long 'a' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "rain",
+        "sound": "./assests/sounds/qasounds/rain.mp3"
+      },
+      {
+        "text": "hat",
+        "sound": "./assests/sounds/qasounds/hat.mp3"
+      },
+      {
+        "text": "jam",
+        "sound": "./assests/sounds/qasounds/jam.mp3"
+      }
+    ],
+    "answer": 0
+  }
+]
+
+      
+    },
+    {
+      "heading": "Long vowel (i, o, u) sounds",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "Which word has a long 'i' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "hill",
+        "sound": "./assests/sounds/qasounds/hill.mp3"
+      },
+      {
+        "text": "hide",
+        "sound": "./assests/sounds/qasounds/hide.mp3"
+      },
+      {
+        "text": "hit",
+        "sound": "./assests/sounds/qasounds/hit.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the word with a long 'o' sound.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "hot",
+        "sound": "./assests/sounds/qasounds/hot.mp3"
+      },
+      {
+        "text": "hop",
+        "sound": "./assests/sounds/qasounds/hop.mp3"
+      },
+      {
+        "text": "hope",
+        "sound": "./assests/sounds/qasounds/hope.mp3"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which word has a long 'u' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "cube",
+        "sound": "./assests/sounds/qasounds/cube.mp3"
+      },
+      {
+        "text": "tub",
+        "sound": "./assests/sounds/qasounds/tub.mp3"
+      },
+      {
+        "text": "sun",
+        "sound": "./assests/sounds/qasounds/sun.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Which word has a long 'i' sound?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "light",
+        "sound": "./assests/sounds/qasounds/light.mp3"
+      },
+      {
+        "text": "lip",
+        "sound": "./assests/sounds/qasounds/lip.mp3"
+      },
+      {
+        "text": "pin",
+        "sound": "./assests/sounds/qasounds/pin.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the word with a long 'u' sound.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "duck",
+        "sound": "./assests/sounds/qasounds/duck.mp3"
+      },
+      {
+        "text": "use",
+        "sound": "./assests/sounds/qasounds/use.mp3"
+      },
+      {
+        "text": "cup",
+        "sound": "./assests/sounds/qasounds/cup.mp3"
+      }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    },
+    {
+      "heading": "Syllables",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "How many syllables are in the word 'apple'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "1",
+        "sound": ""
+      },
+      {
+        "text": "2",
+        "sound": ""
+      },
+      {
+        "text": "3",
+        "sound": ""
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the word with one syllable.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "table",
+        "sound": "./assests/sounds/qasounds/table.mp3"
+      },
+      {
+        "text": "pencil",
+        "sound": "./assests/sounds/qasounds/pencil.mp3"
+      },
+      {
+        "text": "star",
+        "sound": "./assests/sounds/qasounds/star.mp3"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "How many syllables does the word 'elephant' have?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "2",
+        "sound": ""
+      },
+      {
+        "text": "3",
+        "sound": ""
+      },
+      {
+        "text": "4",
+        "sound": ""
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the word with two syllables.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "window",
+        "sound": "./assests/sounds/qasounds/window.mp3"
+      },
+      {
+        "text": "ball",
+        "sound": "./assests/sounds/qasounds/ball.mp3"
+      },
+      {
+        "text": "elephant",
+        "sound": "./assests/sounds/qasounds/elephant.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "How many syllables are in the word 'computer'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "2",
+        "sound": ""
+      },
+      {
+        "text": "3",
+        "sound": ""
+      },
+      {
+        "text": "4",
+        "sound": ""
+      }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Digraph",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "Which word has a vowel digraph?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "boat",
+        "sound": "./assests/sounds/qasounds/boat.mp3"
+      },
+      {
+        "text": "bat",
+        "sound": "./assests/sounds/qasounds/bat.mp3"
+      },
+      {
+        "text": "bun",
+        "sound": "./assests/sounds/qasounds/bun.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word contains the consonant digraph 'sh'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "shop",
+        "sound": "./assests/sounds/qasounds/shop.mp3"
+      },
+      {
+        "text": "sip",
+        "sound": "./assests/sounds/qasounds/sip.mp3"
+      },
+      {
+        "text": "stop",
+        "sound": "./assests/sounds/qasounds/stop.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Which word has a consonant digraph?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "phone",
+        "sound": "./assests/sounds/qasounds/phone.mp3"
+      },
+      {
+        "text": "fan",
+        "sound": "./assests/sounds/qasounds/fan.mp3"
+      },
+      {
+        "text": "pain",
+        "sound": "./assests/sounds/qasounds/pain.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which word has a consonant digraph 'ch'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "cat",
+        "sound": "./assests/sounds/qasounds/cat.mp3"
+      },
+      {
+        "text": "chair",
+        "sound": "./assests/sounds/qasounds/chair.mp3"
+      },
+      {
+        "text": "car",
+        "sound": "./assests/sounds/qasounds/car.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Hear the sound and Which word has a consonant digraph that makes the given sound below?<br>",
+    "questionSound": "./assests/sounds/qasounds/th.mp3",
+    "options": [
+      {
+        "text": "bath",
+        "sound": "./assests/sounds/qasounds/bath.mp3"
+      },
+      {
+        "text": "bag",
+        "sound": "./assests/sounds/qasounds/bag.mp3"
+      },
+      {
+        "text": "bet",
+        "sound": "./assests/sounds/qasounds/bet.mp3"
+      }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Silent letter (L and K)",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "Hear the word and identify if the word has a silent letter 'L'?",
+    "questionSound": "./assests/sounds/qasounds/close.mp3",
+    "options": [
+      {
+        "text": "Yes",
+        "sound": "./assests/sounds/qasounds/yes.mp3"
+      },
+      {
+        "text": "No",
+        "sound": "./assests/sounds/qasounds/no.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Hear the word and identify if the word has a silent letter 'L'?",
+    "questionSound": "./assests/sounds/qasounds/calm.mp3",
+    "options": [
+      {
+        "text": "Yes",
+        "sound": "./assests/sounds/qasounds/yes.mp3"
+      },
+      {
+        "text": "No",
+        "sound": "./assests/sounds/qasounds/no.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "Which word has a silent 'k'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "knife",
+        "sound": "./assests/sounds/qasounds/knife.mp3"
+      },
+      {
+        "text": "king",
+        "sound": "./assests/sounds/qasounds/king.mp3"
+      },
+      {
+        "text": "kite",
+        "sound": "./assests/sounds/qasounds/kite.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "Which word has a silent 'k' at the beginning?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "kit",
+        "sound": "./assests/sounds/qasounds/kit.mp3"
+      },
+      {
+        "text": "kick",
+        "sound": "./assests/sounds/qasounds/kick.mp3"
+      },
+      {
+        "text": "knock",
+        "sound": "./assests/sounds/qasounds/knock.mp3"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Which word has a silent letter 'K'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "Kilo",
+        "sound": "./assests/sounds/qasounds/kilo.mp3"
+      },
+      {
+        "text": "King",
+        "sound": "./assests/sounds/qasounds/king.mp3"
+      },
+      {
+        "text": "Knew",
+        "sound": "./assests/sounds/qasounds/knew.mp3"
+      }
+    ],
+    "answer": 2
+  }
+]
+  
+    },
+    {
+      "heading": "Silent letter (B, C, W)",
+      "questions":[
+  {
+    "questionNo": 26,
+    "question": "Which word has a silent 'b'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "cab",
+        "sound": "./assests/sounds/qasounds/cab.mp3"
+      },
+      {
+        "text": "crab",
+        "sound": "./assests/sounds/qasounds/crab.mp3"
+      },
+      {
+        "text": "comb",
+        "sound": "./assests/sounds/qasounds/comb.mp3"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": "Choose the word with a silent 'c'.",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "scene",
+        "sound": "./assests/sounds/qasounds/scene.mp3"
+      },
+      {
+        "text": "scan",
+        "sound": "./assests/sounds/qasounds/scan.mp3"
+      },
+      {
+        "text": "cent",
+        "sound": "./assests/sounds/qasounds/cent.mp3"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": "Which word begins with a silent 'w'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "whale",
+        "sound": "./assests/sounds/qasounds/whale.mp3"
+      },
+      {
+        "text": "wrap",
+        "sound": "./assests/sounds/qasounds/wrap.mp3"
+      },
+      {
+        "text": "water",
+        "sound": "./assests/sounds/qasounds/water.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": "Which word has a silent 'b' at the end?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "bulb",
+        "sound": "./assests/sounds/qasounds/bulb.mp3"
+      },
+      {
+        "text": "lamb",
+        "sound": "./assests/sounds/qasounds/lamb.mp3"
+      },
+      {
+        "text": "crab",
+        "sound": "./assests/sounds/qasounds/crab.mp3"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "Which word has a silent 'c'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "scissors",
+        "sound": "./assests/sounds/qasounds/scissors.mp3"
+      },
+      {
+        "text": "soccer",
+        "sound": "./assests/sounds/qasounds/soccer.mp3"
+      },
+      {
+        "text": "score",
+        "sound": "./assests/sounds/qasounds/score.mp3"
+      }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Word Meanings",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "What does 'gust' mean?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "A gentle breeze"
+      },
+      {
+        "text": "A strong, sudden burst of wind"
+      },
+      {
+        "text": "A type of cloud"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "Which sentence shows 'glee'?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "The baby cried for milk."
+      },
+      {
+        "text": "The kids jumped and cheered at the playground."
+      },
+      {
+        "text": "The cat slept all day."
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 33,
+    "question": "If someone is 'furious,' they are:",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "Very sleepy"
+      },
+      {
+        "text": "Very hungry"
+      },
+      {
+        "text": "Very angry"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "question": "What does 'frightened' mean?",
+    "questionSound": "",
+    "options": [
+      {
+        "text": "Scared"
+      },
+      {
+        "text": "Excited"
+      },
+      {
+        "text": "Hungry"
+      }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    }
+  ]
+}
